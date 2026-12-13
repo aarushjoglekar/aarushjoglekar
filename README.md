@@ -4,10 +4,10 @@ Hi, my name is Aarush! I'm a junior at Homestead High School. I am passionate ab
 
 ## Skills
 
-**Languages/Frameworks:** Python, Java, ChucK, HTML/CSS/Javascript, React Native<br/>
-**Machine Learning & AI:** PyTorch, Deep Reinforcement Learning (SAC/DroQ), Vision Transformers, CV, OpenCV, DDP, ChAI<br/>
+**Languages/Frameworks:** Python, Java, HTML/CSS/JavaScript, React Native, ChucK, LaTeX<br/>
+**Machine Learning & AI:** PyTorch, Deep RL (SAC/DroQ), Computer Vision, Vision Transformers (ViT, DINOv2), OpenCV, NLP, DDP, ChAI, OpenAI Gymnasium<br/>
 **Robotics & Control:** MuJoCo (physics sim), PID/Feedforward/BangBang, Kalman Filter, PhotonVision, FRC WPILib<br/>
-**Developer Tools:** Git/Github, App Store Deployment, Firebase, Supabase, Canva, Figma
+**Developer Tools:** Git/GitHub, VS Code, Overleaf (LaTeX), App Store Deployment, Firebase, Supabase
 
 ## Contact Me
 **Name:** Aarush Joglekar<br/>
